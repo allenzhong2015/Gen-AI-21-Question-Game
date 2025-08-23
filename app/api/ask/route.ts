@@ -9,9 +9,9 @@ export async function POST(req: NextRequest) {
   const { history } = await req.json();
 
   const prompt = `
-You are playing 21 Questions. Ask the user your next yes/no/maybe question.
-Here is the conversation so far:\n${history.join("\n")}
-Ask the next question:
+    You are playing 21 Questions. Ask the user your next yes/no/maybe question.
+    Here is the conversation so far:\n${history.join("\n")}
+    Ask the next question:
   `;
 
   const completion = await openai.chat.completions.create({
